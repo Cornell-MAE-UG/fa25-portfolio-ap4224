@@ -16,7 +16,7 @@ a) Results from hand calculation of base design showing maximum normal stress (a
 
 b) Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
-![Photo of FEM]({{ "assets/images/3270_baseline_ansys.jpeg" | relative_url }}){: .result-image }
+![Photo of FEM]({{ "assets/images/3270_baseline_ansys.jpeg" | relative_url }}){: style="display: block; width: 100%; max-width: 600px; height: auto; margin: 1rem auto;" }
 
 ![Photo of FEM Part 2]({{ "assets/images/3270_baseline_ansyspart2.jpeg" | relative_url }}){: .result-image }
 
