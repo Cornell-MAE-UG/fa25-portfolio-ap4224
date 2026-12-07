@@ -11,7 +11,7 @@ image: /assets/images/3270_final_project_main_pic.jpeg
 1.1) Results
 a) Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
 
-![Photo of MATLAB]({{ "assets/images/3270_baseline_matlab.jpeg" | relative_url }}){: .inline-image-l}
+![Photo of MATLAB]({{ "assets/images/3270_baseline_matlab_revised.jpeg" | relative_url }}){: .inline-image-l}
 
 
 b) Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
