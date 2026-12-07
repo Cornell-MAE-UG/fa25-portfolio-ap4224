@@ -3,7 +3,7 @@ layout: project
 title: Materials Final Project
 description: CAD and Ansys
 technologies: [MATLAB, CAD, Ansys]
-image: /assets/images/3270_final_project_main_pic.jpeg
+image: /assets/images/3270_final_coverpic.jpeg
 ---
 
 1) The Baseline Design
