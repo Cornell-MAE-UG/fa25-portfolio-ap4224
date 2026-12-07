@@ -21,10 +21,15 @@ b) Results from FEM calculation of base design. From the FEM find the maximum no
 ![Photo of FEM]({{ "assets/images/3270_baseline_ansyspart2.jpeg" | relative_url }}){: .inline-image-l}
 
 1.2) Questions
-a) How do the FEM and hand calculated maximum normal stresses compare? If they
-differ significantly, why?
+a) How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
+
+The FEM max normal stress is higher than the hand calculated max normal stress. The two values are different because the hand calculation uses σ = Mc/I which gives the nominal bending stress assuming a smooth and linear stress distribution. The FEM solves the full 3D elasticity problem and reports the largest stress at any node in the model. Therefore, the two values differ and the FEM maximum normal stress is more likely to be higher.
 
 b) How do the FEM and hand calculated displacements compare? If they differ, why?
+
+The FEM and hand calculated displacements are pretty similar. The hand-calculated deflection is 0.4214 in and the FEM value is 0.424 in. The small difference exists because beam theory assumes a perfectly rigid clamp and ignores shear deformation while the FEM models the entire 3D part. Therefore, the clamped region can flex a little bit and the shear adds a little more deflection. This makes the FEM more flexible and provides a slightly larger deflection.
+
+
 
 
 2) Your Design
