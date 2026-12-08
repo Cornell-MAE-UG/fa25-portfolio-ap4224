@@ -6,4 +6,4 @@ image: /assets/images/3260_cover_page.jpeg
 ---
 
 Here is our report:
-[View the PDF](assets/images/3260_Final_Report.pdf)
+[View Final Report]({{ '/assets/images/3260_Final_Report.pdf' | relative_url }})
