@@ -2,7 +2,7 @@
 layout: project
 title: Fluid-Mechanical Dissection
 description: Fluids dissections for MAE 3230
-image: /assets/images/jet engine.jpg
+image: /assets/images/fluids_portfolio_cover.jpeg
 ---
 
 We dissected a pneumatic sander!
