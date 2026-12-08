@@ -5,4 +5,5 @@ description: Bode plots and active feedback controller design for a satellite
 image: /assets/images/jet engine.jpg
 ---
 
-Incoming!
+Here is our report:
+[View the PDF](assets/images/3260_Final_Report.pdf)
