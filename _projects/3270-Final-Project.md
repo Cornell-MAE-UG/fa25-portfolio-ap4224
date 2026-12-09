@@ -36,6 +36,7 @@ The FEM and hand calculated displacements are pretty similar. The hand-calculate
 
 2.1) Results
 a) Image(s) of CAD model. Must show all key dimensions.
+![Photo of CAD]({{ "assets/images/3270_cad.jpeg" | relative_url }}){: style="display: block; width: 100%; max-width: 600px; height: auto; margin: 1rem auto;" }
 
 b) Describe material used and its relevant mechanical properties.
 
