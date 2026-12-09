@@ -43,6 +43,7 @@ b) Describe material used and its relevant mechanical properties.
 c) Diagram communicating how loads and boundary conditions were applied to your FEM model.
 
 d) Contour plot of maximum normal stress from FEM
+![Photo of FEM]({{ "assets/images/materials_FEM.webp" | relative_url }}){: style="display: block; width: 100%; max-width: 600px; height: auto; margin: 1rem auto;" }
 
 e) Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
 
